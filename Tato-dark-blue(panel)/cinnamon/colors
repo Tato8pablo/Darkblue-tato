@@ -1,0 +1,39 @@
+root {
+/*--indigo-dye: #2B4F68;*/
+color: #2B4F68;
+color: rgb(43,79,104);
+/*--air-force-blue: #4F88B0; (79,136,176) --secColor*/
+color: #4F88B0;
+color: rgb(79,136,176);
+/*--columbia-blue-2: #CAE3EF; (202,227,239) --text*/
+color: #CAE3EF;
+color: rgb(202,227,239);
+/*--columbia-blue: #B8CFDC; (184,207,220) --textAcc*/
+color: #B8CFDC;
+color: rgb(184,207,220);
+/*--paynes-gray: #5D748C; (93,116,140) --mainColor*/
+color: #5D748C;
+color: rgb(93,116,140);
+/*--alice-blue: #DAE9F2; (218,233,242)*/
+color: #DAE9F2;
+color: rgb(218,233,242);
+/*--french-gray: #ABB5C3;*/
+color: #ABB5C3;
+color: rgb(171,181,195);
+/*--ucla-blue: #4475A0;*/
+color: #4475A0;
+color: rgb(68,117,160);
+/*--alice-blue-2: #E6F0F6;*/
+color: #E6F0F6;
+color: rgb(230,240,246);
+}
+
+CAVA
+gradient_color_1 = '#4F9AB7'
+gradient_color_2 = '#6ba7c1'
+gradient_color_3 = '#85b5cc'
+gradient_color_4 = '#9dc2d6'
+gradient_color_5 = '#b4d0e0'
+gradient_color_6 = '#c3d8e7'
+gradient_color_7 = '#d2e0ed'
+gradient_color_8 = '#e0e9f3'
